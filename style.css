@@ -1,0 +1,128 @@
+
+
+:root {
+    --clr-primary-green: #c5f82a;
+
+    --clr-neutral-White: #ffffff;
+    --clr-neutral-Grey: #333333;
+    --clr-neutral-Dark-Grey: #1f1f1f;
+    --clr-neutral-Off-Black: #141414;
+
+    --ff: 'Inter', sans-serif;
+    --fs-body: .875rem;
+    --fs-heading: 1.375rem;
+    --fw-400: 400;
+    --fw-600: 600;
+    --fw-700: 700;
+}
+
+
+/* CSS Reset */
+
+*,
+*::before, 
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0; 
+}
+
+/*base styles*/
+
+h1 {
+    line-height: 1.1rem;
+}
+
+ul, li {
+    list-style: none;
+}
+
+
+a {
+    text-decoration: none;
+    color: var(--clr-neutral-White);    
+}
+
+
+body {
+    text-align: center;
+    font-family: var(--ff);
+    font-size: var(--fs-body);
+    font-weight: var(--fw-400);
+    color: var(--clr-neutral-White);
+    background-color: var(--clr-neutral-Off-Black);
+}
+
+/*text styles*/
+
+.user-name {
+    font-size: var(--fs-heading);
+    font-weight: var(--fw-600);
+    margin-bottom: 1rem;
+    
+}
+
+.user-location {
+    color: var(--clr-primary-green);
+    font-weight: var(--fw-600);
+    margin-bottom: 2rem;
+}
+
+.user-bio {
+    font-style: italic;
+    margin-bottom: 1.5rem;
+    font-family: sans-serif;
+}  
+
+.list-item{
+    display: block;
+    width: 100%;
+    padding: 0.7rem;
+    background-color: var(--clr-neutral-Grey);
+    border-radius: 0.3rem;
+    text-align: center;
+}
+
+.list-item:hover {
+    background-color: var(--clr-primary-green);
+    color: var(--clr-neutral-Off-Black);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    color: var(--clr-primary-green);
+    font-style: italic;
+    margin-inline: auto;
+}
+
+/*layout styles*/
+
+.wrapper{
+    display: grid;
+    place-items: center;
+    min-height: 100dvh;
+    
+}
+
+.profile-container {
+    width: 23%;
+    background: var(--clr-neutral-Dark-Grey);
+    padding: 1.75rem;
+    border-radius: 0.6rem;
+}
+
+.social-links * + *{
+    display: grid;
+    margin-top: .75rem;
+}
+
+/*General styles*/
+
+.user-image {
+    width: 6em;
+    border-radius: 50%;
+    margin-bottom: 1.5rem;
+
+}
